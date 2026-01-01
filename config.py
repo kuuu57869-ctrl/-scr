@@ -1,0 +1,12 @@
+# Pyrogram setup
+API_ID = "36753449"  # Replace this API ID with your actual API ID
+API_HASH = "1ace240c49688311c0f1b45c8c42b9d2"  # Replace this API HASH with your actual API HASH
+SESSION_STRING = "BQIw0CkAQSs3RHE-G0z4D3eP0L1PZUTxbZpYgRQ-1V4zMUliQWj_e1xaaJsgsQjvJhfDnBF5p7DPluhZSJ1WY6RK98t0D0WVzh2oXvpQEUafSByEwa-qrdaRuS9w_CsByVs3PCCbGI19SKaKCudFsrcky4y-WtSc710sR_AYYFqsshV4Nz5bjB65wTdSMkM61142Jnvb75l2FeMXGUE5JJFkZGQjlUuhURA0dK4sC5cYwDpSUzDEiorlDQgTI6pnZyQ8nzGU0Tayl8etnermVD5GxUA4GARPD3ny_fjPUXhhTNd2cds2KFLS5id--tQb4KhFJl5yB3FlSu93IMWYmJPIxIY_SgAAAAGnV1H5AA"  # Replace this SESSION STRING with your actual SESSION_STRING
+BOT_TOKEN = "8415678397:AAEUBvHRVuYeVFKUFbpy1vckuZxd4WGtlwM"  # Replace this BOT_TOKEN
+
+# Admin IDs
+ADMIN_IDS = [7102484985, 7415233736]
+
+# Limits
+DEFAULT_LIMIT = 5000 # Card Scrapping Limit For Everyone
+ADMIN_LIMIT = 50000 # Card Scrapping Limit For Admin
